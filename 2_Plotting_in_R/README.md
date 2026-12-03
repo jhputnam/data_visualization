@@ -153,7 +153,7 @@ Use color sparingly and consistently. A change in color should convey informatio
   + [Color brewer](https://colorbrewer2.org/#type=diverging&scheme=PuOr&n=3) lets you check the box for "colorblind safe" when choosing color schemes
   + The [Okabe Ito color pallete](https://siegal.bio.nyu.edu/color-palette/) only goes up to 8 colors but is great
   + [Kelly's 22 colors of maximum contrast](https://medium.com/@rjurney/kellys-22-colours-of-maximum-contrast-58edb70c90d1) is another resource
-  + Use [vischeck](vischeck.com) or [this simulator](https://www.color-blindness.com/coblis-color-blindness-simulator/) to check how your visualization would look to people with various kinds of color deficiencies
+  + Use [vischeck](https://www.vischeck.com/) or [this simulator](https://www.color-blindness.com/coblis-color-blindness-simulator/) to check how your visualization would look to people with various kinds of color deficiencies
 
 
 ### Code to adjust colors on your plot
